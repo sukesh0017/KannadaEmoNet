@@ -57,11 +57,7 @@ Tested on **701 sentences** that were never used for training.
 | 😲 Surprise | 88.20% |
 | 😐 Neutral | 99.03% |
 
-<div align="center">
 
-![Confusion matrix](results/xlmr/confusion_matrix.png)
-
-</div>
 
 ## 📚 Dataset
 
